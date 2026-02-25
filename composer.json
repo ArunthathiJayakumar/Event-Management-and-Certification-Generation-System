@@ -1,0 +1,15 @@
+{
+    "name": "hack1/event-cert-system",
+    "description": "Event Management System with Automated Certificate Generation (PHP + MySQL)",
+    "type": "project",
+    "require": {
+      "php": ">=8.0",
+      "setasign/fpdf": "^1.8",
+      "chillerlan/php-qrcode": "^4.4"
+    },
+    "autoload": {
+      "psr-4": {
+        "App\\": "app/"
+      }
+    }
+  }

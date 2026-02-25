@@ -1,0 +1,14 @@
+# Composer dependencies
+vendor/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
